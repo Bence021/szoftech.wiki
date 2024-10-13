@@ -1,6 +1,6 @@
 Welcome to the szoftech wiki!
 
-## Git Branch parancsok:
+## Git Bash parancsok:
 
 $ `git config user.name "<name>"` : commitoknál a név beállítása
 
