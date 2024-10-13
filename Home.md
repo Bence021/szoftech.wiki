@@ -2,6 +2,9 @@ Welcome to the szoftech wiki!
 
 Git Branch parancsok:
 
+$ `git config user.name "<name>"` : commitoknál a név beállítása
+
+$ `git config user.email "<email>"` : commitoknál az email beállítása
 
 Maven parancsok:
 
