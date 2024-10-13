@@ -1,12 +1,12 @@
 Welcome to the szoftech wiki!
 
-Git Branch parancsok:
+## Git Branch parancsok:
 
 $ `git config user.name "<name>"` : commitoknál a név beállítása
 
 $ `git config user.email "<email>"` : commitoknál az email beállítása
 
-Maven parancsok:
+## Maven parancsok:
 
 - `mvn -version` : kiirja a verziót (mvn látható ha elérési út helyesen be van állítva) 
 
