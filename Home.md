@@ -10,7 +10,7 @@ $ `git config user.email "<email>"` : commitoknál az email beállítása
 
 - `mvn -version` : kiirja a verziót (mvn látható ha elérési út helyesen be van állítva) 
 
-- `mvn compile` : Build de csak a fordítás tesztek nincsenek és nem futtat. Lefordítja a Java forrásfájlokat a megfelelő függőségekkel együtt. Ez a ázis biztosítja, hogy a kód futtatásra készen legyen, de nem futtatja le a teszteket és nem készít JAR fájlt.
+- `mvn compile` : Build de csak a fordítás, tesztek nincsenek és nem futtat. Lefordítja a Java forrásfájlokat a megfelelő függőségekkel együtt. Ez a ázis biztosítja, hogy a kód futtatásra készen legyen, de nem futtatja le a teszteket és nem készít JAR fájlt.
 
 - `mvn test` : tesztek lefuttatása compile után!
 
