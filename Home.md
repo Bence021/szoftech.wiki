@@ -14,6 +14,8 @@ $ `git config user.email "<email>"` : commitoknál az email beállítása
 
 - `mvn test` : tesztek lefuttatása compile után!
 
+- `mvn test -e` : tesztek lefuttatása compile után és log (debuggolásnál nagyon hasznos ha FAILED lesz valami)!
+
 - `mvn package` : futtatható állomány létrehozása automatikus tesztekkel ha vannak, teszteket nem futtat direktben (JAR-ba csomagolás stb...) A projekt fordítása után egy futtatható vagy telepíthető csomagot készít (például JAR vagy WAR fájlt, a projekt típusától függően)
 - `mvn package -DskipTests` : ugyan az csak nem futtat teszteket...
 
